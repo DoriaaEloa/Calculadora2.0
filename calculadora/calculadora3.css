@@ -1,0 +1,62 @@
+body{
+
+     background-color: #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+
+.celular{
+    width: 300px;
+    height: 550px;
+    background-color: black;
+    border-radius: 30px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    
+}
+
+#tela{
+height:160px ;
+background-color: #10002B;
+color: white;
+font-size: 50px;
+
+display: flex;
+align-items: flex-end;/*joga pra baixo*/
+justify-content: flex-end;/*joga pra direita*/
+
+padding: 10px;
+box-sizing: border-box;
+white-space: nowrap;/*evita quebra d linha*/
+}
+
+button{
+    background-color: blueviolet;
+    height: 70px;
+    width: 70px;
+    border-radius: 10px;
+    font-size: 50px;
+    font-weight: bold;
+    color: aliceblue;
+
+
+}
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* 4 colunas iguais */
+
+    gap: 10px;
+    /* espaço entre botões */
+
+    max-width: 200px;
+}
+.sinais{
+    background-color: #C77DFF;
+}
+.num{
+    background-color: #9D4EDD;
+}

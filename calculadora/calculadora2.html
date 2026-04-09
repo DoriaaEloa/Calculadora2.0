@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="calculadora3.css">
+</head>
+<body>
+    <div class="celular">
+   <div id="tela">
+    <div id="expressao"></div><!--mostra a conta-->
+    <div id="resultado"></div><!--mostra o resultado-->
+   </div>
+<div class="botoes">
+
+    <!-- LINHA 1 -->
+    <button class="sinais" onclick="Mais()">+</button>
+    <button class="sinais" onclick="Subtracao()">-</button>
+    <button class="sinais" onclick="Divisao()">÷</button>
+    <button class="sinais" onclick="Multiplicacao()">×</button>
+
+     <!-- LINHA 1 -->
+    <button class="num" onclick="AdicionarNumero(1)">1</button>
+    <button class="num" onclick="AdicionarNumero(2)">2</button>
+    <button class="num" onclick="AdicionarNumero(3)">3</button>
+    <button class="sinais" onclick="Raiz()">√</button>
+
+   
+
+    <!-- LINHA 2 -->
+    <button class="num" onclick="AdicionarNumero(4)">4</button>
+    <button class="num" onclick="AdicionarNumero(5)">5</button>
+    <button class="num" onclick="AdicionarNumero(6)">6</button>
+    <button class="sinais" onclick="Limpar()">C</button>
+    
+
+      <!-- LINHA 3 -->
+    <button class="num" onclick="AdicionarNumero(7)">7</button>
+    <button class="num" onclick="AdicionarNumero(8)">8</button>
+    <button class="num" onclick="AdicionarNumero(9)">9</button>
+    <button class="sinais" onclick="Calcular()">=</button>
+    
+    <!-- LINHA 5 -->
+    <button class="num" onclick="AdicionarNumero(0)">0</button>
+    <button class="sinais" onclick="Potencia()">x^</button>
+    <button class="sinais" onclick="Porcentagem()">%</button>
+
+</div>
+</div>
+    
+
+ <script type="text/javascript" src="calculadora1.js"></script>
+</body>
+</html>
